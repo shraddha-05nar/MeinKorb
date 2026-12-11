@@ -1,4 +1,4 @@
-# StudBud AI — runnable MVP
+# MeinKorb — runnable MVP
 Student receipt-to-expense tracker. No account, external API key, npm install, or backend required. OCR is a bundled Tesseract.js 7 LSTM model running in a Web Worker; the English traineddata recognizes common Latin-character German receipts, but not a German-specific model.
 
 ## Run locally
