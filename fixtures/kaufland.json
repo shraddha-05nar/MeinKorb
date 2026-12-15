@@ -1,0 +1,27 @@
+{
+  "store": "KAUFLAND",
+  "date": "2026-12-09",
+  "total": "6.46",
+  "items": [
+    {
+      "name": "Basmati Reis",
+      "price": "2.49",
+      "quantity": "1"
+    },
+    {
+      "name": "Knoblauch",
+      "price": "0.89",
+      "quantity": "1"
+    },
+    {
+      "name": "Blumenkohl",
+      "price": "1.99",
+      "quantity": "1"
+    },
+    {
+      "name": "Zucker",
+      "price": "1.09",
+      "quantity": "1"
+    }
+  ]
+}

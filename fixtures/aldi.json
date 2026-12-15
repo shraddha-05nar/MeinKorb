@@ -1,0 +1,27 @@
+{
+  "store": "ALDI",
+  "date": "2026-12-09",
+  "total": "4.57",
+  "items": [
+    {
+      "name": "Vollmilch",
+      "price": "1.29",
+      "quantity": "1"
+    },
+    {
+      "name": "Haferflocken",
+      "price": "0.99",
+      "quantity": "1"
+    },
+    {
+      "name": "Bananen",
+      "price": "2.49",
+      "quantity": "1"
+    },
+    {
+      "name": "Rabatt",
+      "price": "-0.20",
+      "quantity": "1"
+    }
+  ]
+}

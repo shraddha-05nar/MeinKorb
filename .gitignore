@@ -1,0 +1,12 @@
+.venv/
+.env
+*.db
+*.db-*
+data/
+__pycache__/
+.pytest_cache/
+sample_receipts/
+.streamlit/secrets.toml
+node_modules/
+.DS_Store
+benchmark-private/

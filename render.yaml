@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: studbud-ai-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: STUDBUD_HOSTED
+        value: "1"
+      - key: STUDBUD_ACCESS_TOKEN
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: STUDBUD_FRONTEND_ORIGINS
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        sync: false
+      - key: GEMINI_EMBEDDING_MODEL
+        sync: false
+      - key: STUDBUD_WEBHOOK_TOKEN
+        generateValue: true

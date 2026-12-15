@@ -1,0 +1,27 @@
+{
+  "store": "REWE",
+  "date": "2026-12-09",
+  "total": "8.26",
+  "items": [
+    {
+      "name": "Eier",
+      "price": "2.99",
+      "quantity": "1"
+    },
+    {
+      "name": "Joghurt",
+      "price": "0.79",
+      "quantity": "1"
+    },
+    {
+      "name": "Brot",
+      "price": "1.99",
+      "quantity": "1"
+    },
+    {
+      "name": "Apfel",
+      "price": "2.49",
+      "quantity": "1"
+    }
+  ]
+}

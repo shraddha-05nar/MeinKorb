@@ -1,0 +1,11 @@
+{
+  "name":"StudBud read-only budget and pantry alert",
+  "nodes":[
+    {"parameters":{"rule":{"interval":[{"field":"days","daysInterval":1}]}},"id":"scheduler","name":"Daily check","type":"n8n-nodes-base.scheduleTrigger","typeVersion":1.2,"position":[0,0]},
+    {"parameters":{"url":"={{ $env.STUDBUD_API_URL + '/api/alerts' }}","sendHeaders":true,"headerParameters":{"parameters":[{"name":"X-Webhook-Token","value":"={{ $env.STUDBUD_WEBHOOK_TOKEN }}"}]}},"id":"read","name":"Read verified alert summary","type":"n8n-nodes-base.httpRequest","typeVersion":4.2,"position":[220,0]},
+    {"parameters":{"conditions":{"options":{"caseSensitive":true,"typeValidation":"loose"},"conditions":[{"leftValue":"={{ $json.budget_threshold_reached || $json.low_stock_count > 0 }}","rightValue":true,"operator":{"type":"boolean","operation":"true","singleValue":true}}],"combinator":"and"}},"id":"check","name":"Alert needed?","type":"n8n-nodes-base.if","typeVersion":2.2,"position":[440,0]},
+    {"parameters":{"jsCode":"return items.map(item => ({json:{message:'StudBud review requested: budget threshold reached or low pantry stock.', month:item.json.month, low_stock_count:item.json.low_stock_count}}));"},"id":"message","name":"Prepare notification","type":"n8n-nodes-base.code","typeVersion":2,"position":[680,-80]}
+  ],
+  "connections":{"Daily check":{"main":[[{"node":"Read verified alert summary","type":"main","index":0}]]},"Read verified alert summary":{"main":[[{"node":"Alert needed?","type":"main","index":0}]]},"Alert needed?":{"main":[[{"node":"Prepare notification","type":"main","index":0}],[]]}},
+  "active":false,"settings":{"executionOrder":"v1"},"pinData":{}
+}
